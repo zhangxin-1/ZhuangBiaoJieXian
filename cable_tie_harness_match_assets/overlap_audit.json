@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-04",
+  "images": 34,
+  "ties": 172,
+  "correct": 138,
+  "unmatched": 12,
+  "wrong": 22,
+  "reason_counts": {
+    "wrong_crossing": 22,
+    "outside_existing": 5,
+    "no_harness": 7
+  },
+  "with_existing_harness": {
+    "total": 143,
+    "correct": 138,
+    "accuracy": 0.965034965034965
+  },
+  "without_existing_harness": 29,
+  "extension_multiple_candidates": [],
+  "reference_type": "assistant_visual_review_provisional",
+  "user_confirmed": false,
+  "records": [
+    {
+      "sample": "A",
+      "tie": "Z01",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "A_Z01.jpg"
+    },
+    {
+      "sample": "A",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.8014021706404393
+      },
+      "best_ratio": 0.8014021706404393,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "A_Z02.jpg"
+    },
+    {
+      "sample": "P01",
+      "tie": "Z02",
+      "kind": "unmatched",
+      "reason": "outside_existing",
+      "predicted": null,
+      "reference": "H1",
+      "expected_existing": "H1",
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "H1",
+      "current_stage": "extension",
+      "current_correct": true,
+      "image": "P01_Z02.jpg"
+    },
+    {
+      "sample": "P02",
+      "tie": "Z02",
+      "kind": "unmatched",
+      "reason": "outside_existing",
+      "predicted": null,
+      "reference": "H1",
+      "expected_existing": "H1",
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "H1",
+      "current_stage": "extension",
+      "current_correct": true,
+      "image": "P02_Z02.jpg"
+    },
+    {
+      "sample": "P07",
+      "tie": "Z03",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H2",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.6226176332309953,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.6226176332309953,
+      "current_group": "H2",
+      "current_stage": "overlap",
+      "current_correct": false,
+      "image": "P07_Z03.jpg"
+    },
+    {
+      "sample": "P08",
+      "tie": "Z03",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H2",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.5809136463954002,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.5809136463954002,
+      "current_group": "H2",
+      "current_stage": "overlap",
+      "current_correct": false,
+      "image": "P08_Z03.jpg"
+    },
+    {
+      "sample": "P09",
+      "tie": "Z04",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H3",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.9076485522084894,
+        "H4": 0.0
+      },
+      "best_ratio": 0.9076485522084894,
+      "current_group": "H3",
+      "current_stage": "overlap",
+      "current_correct": false,
+      "image": "P09_Z04.jpg"
+    },
+    {
+      "sample": "P10",
+      "tie": "Z04",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H3",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.9326291460443104,
+        "H4": 0.0
+      },
+      "best_ratio": 0.9326291460443104,
+      "current_group": "H3",
+      "current_stage": "overlap",
+      "current_correct": false,
+      "image": "P10_Z04.jpg"
+    },
+    {
+      "sample": "P11",
+      "tie": "Z04",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_red",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P11_Z04.jpg"
+    },
+    {
+      "sample": "P11",
+      "tie": "Z05",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P11_Z05.jpg"
+    },
+    {
+      "sample": "P11",
+      "tie": "Z06",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.01814130330283663
+      },
+      "best_ratio": 0.01814130330283663,
+      "current_group": "G3",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P11_Z06.jpg"
+    },
+    {
+      "sample": "P12",
+      "tie": "Z04",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_red",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P12_Z04.jpg"
+    },
+    {
+      "sample": "P12",
+      "tie": "Z05",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P12_Z05.jpg"
+    },
+    {
+      "sample": "P12",
+      "tie": "Z06",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.03646955045062278
+      },
+      "best_ratio": 0.03646955045062278,
+      "current_group": "G3",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P12_Z06.jpg"
+    },
+    {
+      "sample": "P13",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_red",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P13_Z02.jpg"
+    },
+    {
+      "sample": "P13",
+      "tie": "Z03",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P13_Z03.jpg"
+    },
+    {
+      "sample": "P13",
+      "tie": "Z04",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "G3",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P13_Z04.jpg"
+    },
+    {
+      "sample": "P14",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_red",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P14_Z02.jpg"
+    },
+    {
+      "sample": "P14",
+      "tie": "Z03",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P14_Z03.jpg"
+    },
+    {
+      "sample": "P14",
+      "tie": "Z04",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "G3",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P14_Z04.jpg"
+    },
+    {
+      "sample": "P15",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P15_Z02.jpg"
+    },
+    {
+      "sample": "P15",
+      "tie": "Z03",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P15_Z03.jpg"
+    },
+    {
+      "sample": "P16",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P16_Z02.jpg"
+    },
+    {
+      "sample": "P16",
+      "tie": "Z03",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P16_Z03.jpg"
+    },
+    {
+      "sample": "P17",
+      "tie": "Z01",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P17_Z01.jpg"
+    },
+    {
+      "sample": "P17",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.8615943907185247
+      },
+      "best_ratio": 0.8615943907185247,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P17_Z02.jpg"
+    },
+    {
+      "sample": "P18",
+      "tie": "Z01",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P18_Z01.jpg"
+    },
+    {
+      "sample": "P18",
+      "tie": "Z02",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P18_Z02.jpg"
+    },
+    {
+      "sample": "P29",
+      "tie": "Z01",
+      "kind": "unmatched",
+      "reason": "outside_existing",
+      "predicted": null,
+      "reference": "H1",
+      "expected_existing": "H1",
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "H1",
+      "current_stage": "extension",
+      "current_correct": true,
+      "image": "P29_Z01.jpg"
+    },
+    {
+      "sample": "P30",
+      "tie": "Z01",
+      "kind": "unmatched",
+      "reason": "outside_existing",
+      "predicted": null,
+      "reference": "H1",
+      "expected_existing": "H1",
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "H1",
+      "current_stage": "extension",
+      "current_correct": true,
+      "image": "P30_Z01.jpg"
+    },
+    {
+      "sample": "P31",
+      "tie": "Z01",
+      "kind": "unmatched",
+      "reason": "outside_existing",
+      "predicted": null,
+      "reference": "H1",
+      "expected_existing": "H1",
+      "overlap_ratios": {
+        "H1": 0.0,
+        "H2": 0.0,
+        "H3": 0.0,
+        "H4": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "H1",
+      "current_stage": "extension",
+      "current_correct": true,
+      "image": "P31_Z01.jpg"
+    },
+    {
+      "sample": "P32",
+      "tie": "Z05",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_red",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 1.0
+      },
+      "best_ratio": 1.0,
+      "current_group": "G1",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P32_Z05.jpg"
+    },
+    {
+      "sample": "P32",
+      "tie": "Z06",
+      "kind": "wrong",
+      "reason": "wrong_crossing",
+      "predicted": "H1",
+      "reference": "V_green",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.792459812309423
+      },
+      "best_ratio": 0.792459812309423,
+      "current_group": "G2",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P32_Z06.jpg"
+    },
+    {
+      "sample": "P32",
+      "tie": "Z07",
+      "kind": "unmatched",
+      "reason": "no_harness",
+      "predicted": null,
+      "reference": "V_yellow",
+      "expected_existing": null,
+      "overlap_ratios": {
+        "H1": 0.0
+      },
+      "best_ratio": 0.0,
+      "current_group": "G3",
+      "current_stage": "inferred_run",
+      "current_correct": true,
+      "image": "P32_Z07.jpg"
+    }
+  ],
+  "source_sha256": {
+    "matching.py": "654426aedc933f63b7a2d59140bfb82f1063717fc7662cd04484a75dab413873",
+    "evaluation.json": "f589ddd06a79b0b174d70c8bec027be9214be753811c8c1cad675f2bbb34c51f",
+    "reference_frozen.json": "8dbe1d9b1bd708ed666eac09e5bc14382646d998228cf6ab8d27938ec9ccbc47"
+  }
+}

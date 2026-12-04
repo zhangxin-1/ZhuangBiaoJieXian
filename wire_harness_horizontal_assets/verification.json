@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "status": "passed",
+  "opencv_version": "4.10.0",
+  "mask_source": "fixed HSV color threshold",
+  "masks_reproduced": 5,
+  "geometries_reproduced": 4,
+  "ground_truth_accuracy_claimed": false,
+  "checks": [
+    {
+      "panel": "A",
+      "harness": "H1",
+      "mask_pixel_equal": true,
+      "status": "ok",
+      "points": 881,
+      "points_equal": true,
+      "angle_deg": 1.172434242865819,
+      "angle_difference_deg": 0.0
+    },
+    {
+      "panel": "B",
+      "harness": "H1",
+      "mask_pixel_equal": true,
+      "status": "ok",
+      "points": 696,
+      "points_equal": true,
+      "angle_deg": 1.2282966635351613,
+      "angle_difference_deg": 0.0
+    },
+    {
+      "panel": "B",
+      "harness": "H2",
+      "mask_pixel_equal": true,
+      "status": "ok",
+      "points": 864,
+      "points_equal": true,
+      "angle_deg": 2.2596000736397457,
+      "angle_difference_deg": 0.0
+    },
+    {
+      "panel": "B",
+      "harness": "H3",
+      "mask_pixel_equal": true,
+      "status": "unavailable",
+      "reason": "vertical_harness_not_horizontal"
+    },
+    {
+      "panel": "B",
+      "harness": "H4",
+      "mask_pixel_equal": true,
+      "status": "ok",
+      "points": 463,
+      "points_equal": true,
+      "angle_deg": -5.051471873368627,
+      "angle_difference_deg": 0.0
+    }
+  ]
+}

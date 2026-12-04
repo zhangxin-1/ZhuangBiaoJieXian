@@ -1,0 +1,20 @@
+{
+  "threshold": 0.35,
+  "comparison": "strictly_greater_than",
+  "reference_user_confirmed": false,
+  "n": 297,
+  "originals": 32,
+  "regions": 35,
+  "intact": {
+    "correct": 297,
+    "wrong": 0,
+    "unassigned": 0
+  },
+  "removed": {
+    "false_match": 0,
+    "unassigned": 297
+  },
+  "max_remaining_wrong_overlap": 0.34108397903104437,
+  "scope": "Re-evaluate recorded candidate overlaps in the same wiring region; synthetic one-instance deletion; not an independent deployment accuracy estimate.",
+  "source_cases_sha256": "3dc000e85d4fec34ba68ae4468d8e82db45a44b7b9006bd5728d7eb9b3a8d035"
+}

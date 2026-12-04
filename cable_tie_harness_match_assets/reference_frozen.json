@@ -1,0 +1,1249 @@
+{
+  "reference_type": "assistant_visual_review_provisional",
+  "user_confirmed": false,
+  "procedure": "Original search crop plus numbered unmodified detections; no association output shown when recording references",
+  "definition": "H IDs refer to detected harnesses. V_color denotes a separate vertical wire run, not an added detector result. A horizontal continuation across the narrow frame occlusion is assigned to the same horizontal run.",
+  "notes": {
+    "P01/Z02": "horizontal continuation beyond narrow frame; outside H1 box",
+    "P02/Z02": "same horizontal continuation as P01",
+    "P07/Z03": "loose tie surrounds vertical green leads; tail makes its box tall",
+    "P08/Z03": "loose tie surrounds vertical green leads",
+    "P09/Z04": "loose tie on vertical green leads below crossing",
+    "P10/Z04": "loose tie on vertical green leads below crossing",
+    "P29/Z01": "horizontal continuation outside H1 box, before downward elbow",
+    "P30/Z01": "horizontal continuation outside H1 box, before downward elbow",
+    "P31/Z01": "horizontal continuation outside H1 box, before downward elbow"
+  },
+  "images": {
+    "A": {
+      "split": "illustration",
+      "detection_sha256": "01482dc66cd273c2065c206534bc5c0ed14d26a155caf80a3ac4267c4a7ef825",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "B": {
+      "split": "illustration",
+      "detection_sha256": "8375343af4780d82270a648a5af4bc1db40da7058da4e73a03a84e16e0f7b6b4",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P01": {
+      "split": "development",
+      "detection_sha256": "22fd86e87d32b9de8b48865d435f35511fe598eb3d2d6009d072c7d1c19d653d",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P02": {
+      "split": "development",
+      "detection_sha256": "80d86bd048364a6a33a7060f2059e9632c0d7cce9ad389b83762a2922a1e7fdc",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P03": {
+      "split": "heldout",
+      "detection_sha256": "5406fe97d6e74999ef8bec182ea892639eb7b57aa0a241004b4dfe6205559e15",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P04": {
+      "split": "heldout",
+      "detection_sha256": "f7406e5398119f990d0a0aa8be732d89e0ffbec9bfe8d585550902e572a016f6",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P05": {
+      "split": "development",
+      "detection_sha256": "7fe7604a12f094a66647eda547300f7aa44440ad45d238e479f223c48e712644",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P06": {
+      "split": "development",
+      "detection_sha256": "5f4e857bd5dd54b922d881dde8a6f2a11f6dc2b0b57579494464b1c22289e646",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P07": {
+      "split": "heldout",
+      "detection_sha256": "cfc01cd0bc4be59d9aa481ae1bccee032dcd5aa85f0814f407e0267ff8cac5a3",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P08": {
+      "split": "heldout",
+      "detection_sha256": "0689ea9fdc714c7352d19a5c756510c9a8a210605e175cf74dcb67d7512dc89d",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P09": {
+      "split": "development",
+      "detection_sha256": "0914bc63d6ee0b4ed016c8dc8c134b32109f6cb6c7856b479642dfc5a6cff8d7",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z10",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z11",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P10": {
+      "split": "development",
+      "detection_sha256": "1760f50ab7cd4cfde327635134bb6002f0df6a9796189b0ac887f81780662bb5",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z10",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z11",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P11": {
+      "split": "heldout",
+      "detection_sha256": "ce2af68196f2dd7d4f86fb3daed06e69f803a00d658351ee5d577e80acc92829",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_red",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P12": {
+      "split": "heldout",
+      "detection_sha256": "9989a95a535181848ebd16973bb22f5726aede98841517a7b160c59ac0412f82",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_red",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P13": {
+      "split": "development",
+      "detection_sha256": "4c84ccc3844ad777e8d6af544ab5a8197ecb772d3ec5bea71c8b33a7ac669e5d",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_red",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P14": {
+      "split": "development",
+      "detection_sha256": "0091882f6d8636d5a6da93a9e6b6ead42ff1abc658f5b2887990cdebf5f31469",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_red",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P15": {
+      "split": "heldout",
+      "detection_sha256": "169020e130c1c8cdd11e0ade4a1c6411dce17f243ad9cec6ffb1fab89240e771",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P16": {
+      "split": "heldout",
+      "detection_sha256": "6acb178a2976576ac2cc4e1369182f8b37898067ca0f75180d1e02ab2a6dd27b",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P17": {
+      "split": "development",
+      "detection_sha256": "8e1a1a02ed83a52dd32c7c94583450f501c3c97c700927ab37b244effb070389",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P18": {
+      "split": "development",
+      "detection_sha256": "34ec267a66b10861f6787d4c78a8327c00f783e4abdb7082e0f01a66bc74d36e",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P19": {
+      "split": "heldout",
+      "detection_sha256": "823898ca3d90138e7d432c17d0a8cd37ad078b754ed3a9aafc6e1c1e7cb0c04e",
+      "ties": []
+    },
+    "P20": {
+      "split": "heldout",
+      "detection_sha256": "2d23b569c941c0c3e7bc5f899e837e206431b397333fcc4c842f05c0756415ff",
+      "ties": []
+    },
+    "P21": {
+      "split": "development",
+      "detection_sha256": "1665e22ad643ec4997c7c6b1da079b0ad42836559065cafa0c5c74ac4a0d2a45",
+      "ties": []
+    },
+    "P22": {
+      "split": "development",
+      "detection_sha256": "a9380269050c308501aad983215af4b6cc290ba2dc088583c222854b4b26e7dc",
+      "ties": []
+    },
+    "P23": {
+      "split": "heldout",
+      "detection_sha256": "adaaa0824fec4bd70c65568de36bfeeda4e0a085a1e92dc481eaa48c0e9770b8",
+      "ties": []
+    },
+    "P24": {
+      "split": "heldout",
+      "detection_sha256": "2f9c1e0bedb129685ebc46491e6f23e5021017f189ef554442a52e4e82c060a3",
+      "ties": []
+    },
+    "P25": {
+      "split": "development",
+      "detection_sha256": "c20ebd027185308fcf245d14586da4767eee19eefbc28f89d3c7a409eaf73dd9",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P26": {
+      "split": "development",
+      "detection_sha256": "2a46740b1b9d456932a45cdf6b5d54ccbe6edb1b7581deddac006ecbf7bc04c8",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P27": {
+      "split": "heldout",
+      "detection_sha256": "cfdd31f5d6c50307e75f30dd29f36b943c129650c3603f08b0400483ef4196c3",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P28": {
+      "split": "heldout",
+      "detection_sha256": "b3fb993e1cbb72b4681b237b2d18714f816f769cfcfd84cd61d3c69eac415fc5",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P29": {
+      "split": "development",
+      "detection_sha256": "bae005d0c0c242ffdde00ed6e11635a21e0c696139f66d12fb23e89b50f5ecfe",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z10",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z11",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z12",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z13",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z14",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z15",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z16",
+          "physical_group": "H4",
+          "existing_harness": "H4",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P30": {
+      "split": "development",
+      "detection_sha256": "8b744eba53ad45b5c5a796c9f36a5009047d1676abb30dcd57ebe15970ed3c70",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z08",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z09",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z10",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z11",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        }
+      ]
+    },
+    "P31": {
+      "split": "heldout",
+      "detection_sha256": "4887d7c5b7d5bc69f191a92f718f03d8dbfac8c2a66fdb2fc22053dab4164375",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "H2",
+          "existing_harness": "H2",
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "H3",
+          "existing_harness": "H3",
+          "bundle_direction": "H"
+        }
+      ]
+    },
+    "P32": {
+      "split": "heldout",
+      "detection_sha256": "0a660e5dd9e9962495f6ce5f3b0d81f97f0bafc928759d228e5bf86e5d526434",
+      "ties": [
+        {
+          "tie": "Z01",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z02",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z03",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z04",
+          "physical_group": "H1",
+          "existing_harness": "H1",
+          "bundle_direction": "H"
+        },
+        {
+          "tie": "Z05",
+          "physical_group": "V_red",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z06",
+          "physical_group": "V_green",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        },
+        {
+          "tie": "Z07",
+          "physical_group": "V_yellow",
+          "existing_harness": null,
+          "bundle_direction": "V"
+        }
+      ]
+    }
+  }
+}

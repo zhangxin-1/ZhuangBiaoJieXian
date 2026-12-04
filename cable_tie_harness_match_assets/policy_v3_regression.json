@@ -1,0 +1,10 @@
+{
+  "samples": 34,
+  "real_intervals": 89,
+  "new_supplemental_intervals": 0,
+  "stress_removed_intervals": 19,
+  "status": "passed",
+  "policy": "supplemental groups have no spacing; multiple fitting groups use minimum position residual",
+  "stress_cases": 8,
+  "stress_correct": 27
+}
